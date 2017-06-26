@@ -1,0 +1,1 @@
+Welcome to the nfu_newmedia_python wiki!
